@@ -7,8 +7,9 @@ Este repositório reúne os meus principais projetos pessoais e acadêmicos na �
 
 ### Tecnologias e Ferramentas
 - JavaScript
-- C#
 - Java
+- Python
+- Node.js
 - HTML e CSS
 - ESP32 / Arduino
 - APIs REST
